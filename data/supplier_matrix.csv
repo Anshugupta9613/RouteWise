@@ -1,0 +1,5 @@
+supplier_id,location,cost_per_unit,lead_time_days,reliability_score,inventory_available,transport_mode
+S1,Mexico,12,5,0.92,5000,Truck
+S2,Vietnam,9,18,0.85,20000,Ocean
+S3,India,10,14,0.88,15000,Air
+S4,Poland,11,9,0.90,8000,Rail
